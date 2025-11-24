@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="styleSheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="header">
+        
+         <h1>Happy Birthday Princess 🥳 </h1>
+
+         <img class="Youlla" src="/images/YoullA.jpg">
+         
+         <h2 id="age">19 years old</h2>
+
+         <h4 id="date">11/11/2025</h3> 
+
+    </div>
+
+    <div class="gift">
+            <h2>here's how I felt that day 🙃</h2>
+            <div class="gift-cover" id="first"></div>
+    </div>
+
+    <div class="gift">
+            <h2>How people react when you enter</h2>
+            <div class="gift-cover" id="second"></div>
+    </div>
+
+    <div class="gift">
+            <h2>If I had to describe you with ONE Word 👇🏻</h2>
+            <div class="gift-cover" id="third"></div>
+    </div>
+
+    <div class="gift">
+            <h2>The only person as beautiful as you ✨</h2>
+            <div class="gift-cover" id="fourd"></div>
+    </div>
+
+    <div class="LASTE">
+        <h1>Youlla's famous saying</h1>
+        <div class="lastO" id="last"></div>
+    </div>
+    <button id="YFS">Click to show</button>
+    
+    <!-- حاوية الصورة -->
+    <div class="image-container" id="imageContainer">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <img src="/images/Youlla-H.gif" alt="الصورة المعروضة">
+    </div>
+
+
+
+
+
+
+
+     <script>
+        document.getElementById('YFS').addEventListener('click', function() {
+            document.getElementById('imageContainer').classList.add('active');
+        });
+
+        document.getElementById('closeBtn').addEventListener('click', function() {
+            document.getElementById('imageContainer').classList.remove('active');
+        });
+
+        // إغلاق الصورة عند النقر خارجها
+        document.getElementById('imageContainer').addEventListener('click', function(e) {
+            if (e.target === this) {
+                this.classList.remove('active');
+            }
+        });
+    </script>
+
+
+
+</body>
+</html>
